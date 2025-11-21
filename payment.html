@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Raahi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 80px 5%;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .page-content h1 {
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .payment-section {
+            text-align: left;
+            margin-bottom: 40px;
+        }
+        .payment-section h2 {
+            color: #A280B9;
+            border-bottom: 2px solid #A280B9;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        .payment-method-card {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #ddd;
+        }
+        .payment-method-card i {
+            font-size: 1.5em;
+            color: #5DF9EF;
+            margin-right: 15px;
+        }
+        .payment-method-card span {
+            font-weight: 600;
+        }
+        .add-method-btn {
+            background-color: #FFA8B6;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo">Raahi</span>
+            <span class="tagline">Har safar apka sathi</span>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <section class="page-content">
+        <h1>Payment Methods & History</h1>
+
+        <div class="payment-section">
+            <h2><i class="fas fa-wallet"></i> My Wallet</h2>
+            <div style="background-color: #51E2F5; color: white; padding: 20px; border-radius: 8px; text-align: center;">
+                <p style="margin: 0; font-size: 1.1em;">Raahi Wallet Balance</p>
+                <p style="margin: 5px 0 0 0; font-size: 2.5em; font-weight: 700;">₹ 542.50</p>
+                <button style="background: white; color: #51E2F5; padding: 8px 15px; border: none; border-radius: 4px; margin-top: 10px; font-weight: 600;">Add Money</button>
+            </div>
+        </div>
+
+        <div class="payment-section">
+            <h2><i class="fas fa-credit-card"></i> Saved Payment Options</h2>
+            
+            <div class="payment-method-card">
+                <div><i class="fab fa-cc-visa"></i> <span>Visa ending in 4567</span></div>
+                <button class="edit-btn" style="color: #FFA8B6;">Remove</button>
+            </div>
+            
+            <div class="payment-method-card">
+                <div><i class="fas fa-money-check-alt"></i> <span>UPI (Google Pay)</span></div>
+                <button class="edit-btn" style="color: #FFA8B6;">Default</button>
+            </div>
+
+            <button class="add-method-btn">Add New Payment Method</button>
+        </div>
+    </section>
+    
+    <footer>2025 Raahi Ride. All rights reserved.</footer>
+</body>
+</html>

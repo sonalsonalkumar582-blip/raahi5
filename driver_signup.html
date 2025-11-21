@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drive with Raahi - Partner Signup</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 80px 5%;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .page-content h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .driver-benefits-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .driver-benefits-list li {
+            flex: 1 1 40%;
+            background-color: #e6f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: left;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .driver-benefits-list i {
+            color: #FFA8B6;
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        .signup-form-container {
+            margin-top: 40px;
+            padding: 30px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            text-align: left;
+        }
+        .signup-form-container h2 {
+            color: #5DF9EF;
+            margin-bottom: 20px;
+        }
+        .signup-btn {
+            display: block;
+            width: 100%;
+            background-color: #FFA8B6;
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+        }
+        /* (Assuming form elements are handled by your main style.css) */
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo">Raahi</span>
+            <span class="tagline">Har safar apka sathi</span>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+    <section class="page-content">
+        <h1>Be a Raahi Partner: Drive and Earn</h1>
+        <p style="font-size: 1.1em;">
+            Join thousands of successful drivers and riders who choose Raahi. Enjoy flexible hours, transparent earnings, and dedicated support.
+        </p>
+
+        <ul class="driver-benefits-list">
+            <li><i class="fas fa-money-bill-wave"></i> *Higher Earnings:* Competitive commission rates and performance bonuses.</li>
+            <li><i class="fas fa-clock"></i> *Flexible Schedule:* Work when you want, set your own hours.</li>
+            <li><i class="fas fa-shield-alt"></i> *Driver Safety:* 24/7 in-app emergency support and insurance coverage.</li>
+            <li><i class="fas fa-star"></i> *Transparent System:* Clear daily statements and timely payouts.</li>
+        </ul>
+
+        <div class="signup-form-container">
+            <h2>Start Your Partnership Today</h2>
+            <form action="/submit_driver_signup" method="POST">
+                <input type="text" placeholder="Full Name" required style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                <input type="email" placeholder="Email Address" required style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                <input type="tel" placeholder="Mobile Number" required style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                <select required style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                    <option value="">Select Vehicle Type</option>
+                    <option value="cab">Car/Cab</option>
+                    <option value="bike">Bike/Scooter</option>
+                    <option value="auto">Auto-rickshaw</option>
+                </select>
+                <button type="submit" class="signup-btn">Proceed to Document Verification</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer>2025 Raahi Ride. All rights reserved.</footer>
+</body>
+</html>

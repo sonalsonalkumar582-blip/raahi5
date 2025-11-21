@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raahi Blog: Travel Stories and Updates</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 80px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .page-content h1 {
+            color: #1a1a1a;
+            margin-bottom: 50px;
+            font-size: 2.5em;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .blog-post {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            overflow: hidden;
+            text-align: left;
+            transition: transform 0.3s;
+        }
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        .post-image {
+            height: 200px;
+            background-color: #eee;
+            background-size: cover;
+            background-position: center;
+        }
+        .post-content {
+            padding: 20px;
+        }
+        .post-content h3 {
+            font-size: 1.5em;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        .post-content p {
+            color: #666;
+            font-size: 0.95em;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        .read-more {
+            color: #51E2F5;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .post-meta {
+            font-size: 0.8em;
+            color: #999;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo">Raahi</span>
+            <span class="tagline">Har safar apka sathi</span>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+    <section class="page-content">
+        <h1>Travel, Tech, and Community: The Raahi Blog</h1>
+
+        <div class="blog-grid">
+            
+            <div class="blog-post">
+                <div class="post-image" style="background-image: url('https://via.placeholder.com/400x200/51E2F5/FFFFFF?text=City+Travel+Tips')"></div>
+                <div class="post-content">
+                    <h3>The Ultimate Guide to Navigating City Traffic with Raahi Cab Economy</h3>
+                    <p>Learn the best times to book and use hidden shortcuts to save time on your daily commute. Efficiency guaranteed!</p>
+                    <div class="post-meta">By Admin | Oct 20, 2025</div>
+                    <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-post">
+                <div class="post-image" style="background-image: url('https://via.placeholder.com/400x200/FFA8B6/FFFFFF?text=Safety+on+Wheels')"></div>
+                <div class="post-content">
+                    <h3>Raahi's 5-Point Safety Commitment: How We Keep Your Ride Secure</h3>
+                    <p>Safety is our core value. Dive deep into the technology and protocols we use to ensure every ride is a secure one for you.</p>
+                    <div class="post-meta">By Safety Team | Oct 10, 2025</div>
+                    <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="blog-post">
+                <div class="post-image" style="background-image: url('https://via.placeholder.com/400x200/A280B9/FFFFFF?text=Parcel+Delivery')"></div>
+                <div class="post-content">
+                    <h3>Small Parcels, Big Impact: The Future of Local Deliveries with Raahi</h3>
+                    <p>From essential documents to urgent gifts, find out why our Parcel service is the fastest and most reliable way to send items across the city.</p>
+                    <div class="post-meta">By Logistics Team | Sep 30, 2025</div>
+                    <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <footer>2025 Raahi Ride. All rights reserved.</footer>
+</body>
+</html>

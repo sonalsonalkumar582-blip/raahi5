@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Raahi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 80px 5%;
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .page-content h1 {
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .settings-group {
+            text-align: left;
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #fcfcfc;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .settings-group h2 {
+            color: #51E2F5;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        .setting-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .setting-item:last-child {
+            border-bottom: none;
+        }
+        .setting-item label {
+            font-weight: 500;
+            color: #1a1a1a;
+        }
+        .toggle-switch { /* Basic Toggle Style */
+            width: 50px;
+            height: 25px;
+            background-color: #ccc;
+            border-radius: 15px;
+            position: relative;
+        }
+        /* You'd need JavaScript/CSS for full toggle functionality */
+        .logout-btn {
+            background-color: #FFA8B6;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo">Raahi</span>
+            <span class="tagline">Har safar apka sathi</span>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+    <section class="page-content">
+        <h1>Settings</h1>
+
+        <div class="settings-group">
+            <h2>Account</h2>
+            <div class="setting-item">
+                <label>Change Password</label>
+                <button style="background: none; border: none; color: #FFA8B6; cursor: pointer;">Update</button>
+            </div>
+            <div class="setting-item">
+                <label>Linked Devices</label>
+                <button style="background: none; border: none; color: #FFA8B6; cursor: pointer;">Manage</button>
+            </div>
+        </div>
+        
+        <div class="settings-group">
+            <h2>App Preferences</h2>
+            <div class="setting-item">
+                <label>Receive Push Notifications</label>
+                <div class="toggle-switch" style="background-color: #5DF9EF;"></div>
+            </div>
+            <div class="setting-item">
+                <label>Default Language</label>
+                <span>English</span>
+                <button style="background: none; border: none; color: #FFA8B6; cursor: pointer;">Change</button>
+            </div>
+            <div class="setting-item">
+                <label>Location Sharing</label>
+                <div class="toggle-switch"></div>
+            </div>
+        </div>
+
+        <button class="logout-btn">Log Out</button>
+    </section>
+    
+    <footer>2025 Raahi Ride. All rights reserved.</footer>
+</body>
+</html>

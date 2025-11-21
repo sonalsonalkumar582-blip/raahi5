@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Rides - Raahi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .page-content {
+            padding: 80px 5%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .page-content h1 {
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+        .ride-history-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        .ride-history-tabs button {
+            background: none;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            font-size: 1.1em;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            font-weight: 600;
+            color: #666;
+        }
+        .ride-history-tabs button.active {
+            border-bottom-color: #FFA8B6;
+            color: #FFA8B6;
+        }
+        .ride-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .ride-details {
+            text-align: left;
+        }
+        .ride-details h3 {
+            margin: 0 0 5px 0;
+            color: #1a1a1a;
+        }
+        .ride-details p {
+            margin: 2px 0;
+            font-size: 0.9em;
+            color: #666;
+        }
+        .ride-status {
+            font-weight: 700;
+            color: #51E2F5;
+        }
+        .view-btn {
+            background-color: #51E2F5;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo">Raahi</span>
+            <span class="tagline">Har safar apka sathi</span>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <section class="page-content">
+        <h1>My Rides</h1>
+
+        <div class="ride-history-tabs">
+            <button class="active">Past Rides</button>
+            <button>Upcoming</button>
+            <button>Cancelled</button>
+        </div>
+
+        <div class="ride-card">
+            <div class="ride-details">
+                <h3>Trip to Airport Terminal 1</h3>
+                <p>Date: Oct 28, 2025 | Service: Cab Premium</p>
+                <p>Fare: ₹ 850.00</p>
+            </div>
+            <div class="ride-status">Completed</div>
+            <button class="view-btn">View Details</button>
+        </div>
+
+        <div class="ride-card">
+            <div class="ride-details">
+                <h3>Office Commute</h3>
+                <p>Date: Oct 27, 2025 | Service: Bike</p>
+                <p>Fare: ₹ 65.00</p>
+            </div>
+            <div class="ride-status">Completed</div>
+            <button class="view-btn">View Details</button>
+        </div>
+        
+        <div class="ride-card">
+            <div class="ride-details">
+                <h3>Parcel Delivery to Sector 12</h3>
+                <p>Date: Oct 26, 2025 | Service: Parcel</p>
+                <p>Fare: ₹ 120.00</p>
+            </div>
+            <div class="ride-status">Completed</div>
+            <button class="view-btn">View Details</button>
+        </div>
+    </section>
+    
+    <footer>2025 Raahi Ride. All rights reserved.</footer>
+</body>
+</html>
